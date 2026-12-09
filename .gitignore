@@ -1,0 +1,11 @@
+# Local copyrighted / large audio binaries (kept locally, not pushed to GitHub)
+assets/*.flac
+assets/*.mp3
+assets/*.m4a
+assets/*.wav
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
