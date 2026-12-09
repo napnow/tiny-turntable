@@ -23,6 +23,6 @@ SOFTWARE.
 ---
 
 Third-party attributions:
-- Photorealistic turntable Web Component (`vinyl-deck.js`) and Blender graphite renders (`assets/graphite/`):
-  Copyright (c) 2026 vinyl-deck contributors (https://github.com/madebyalexander/vinyl-deck), licensed under MIT.
+- Original design inspiration, photorealistic turntable Web Component (`vinyl-deck.js`), and Blender graphite renders (`assets/graphite/`):
+  Created by Sasha (@builtbysasha on X / https://github.com/madebyalexander/vinyl-deck), licensed under MIT.
 - Mechanical sound effects (`sfx/`): CC0 (see `sfx/LICENSE.txt`).
