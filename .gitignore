@@ -1,7 +1,5 @@
-# Local copyrighted / large audio binaries (kept locally, not pushed to GitHub)
+# Keep raw lossless masters local; web-optimized MP3s are tracked for GitHub Pages preview
 assets/*.flac
-assets/*.mp3
-assets/*.m4a
 assets/*.wav
 
 # OS & editor files

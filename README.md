@@ -37,7 +37,7 @@ node server.mjs
 
 Then open [http://127.0.0.1:4179](http://127.0.0.1:4179) in your browser.
 
-> **Note on audio assets**: Large/copyrighted audio files (`*.flac`, `*.mp3`) are excluded via `.gitignore`. Without local audio files in `assets/`, the player automatically falls back to the built-in Web Audio vinyl synth, or you can load any local MP3/FLAC file using the **Load MP3** button in the bottom dock.
+> **Note**: You can also load any local MP3/FLAC file and custom album artwork directly using the **Load MP3** / **Cover** buttons in the bottom dock.
 
 ## Attributes & JS API
 
