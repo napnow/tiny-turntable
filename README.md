@@ -1,33 +1,16 @@
 # Tiny Turntable
 
-A tiny, zero-dependency isometric 3D vinyl turntable Web Component (`<tiny-turntable>`) with realistic 3-stage tonearm physics, Web Audio needle-drop & vinyl crackle, and customizable finishes.
+A photorealistic isometric 3D desktop vinyl turntable showcase powered by [`vinyl-deck`](https://github.com/madebyalexander/vinyl-deck) (MIT), paired with a tactile 7-inch Polaroid companion sleeve, real mechanical SFX, Light/Dark studio modes, and full-length track playback.
 
-一个零依赖、高质感的等距 3D 迷你黑胶唱机 Web Component，内置三段式物理唱臂动画、黑胶落针音效与多材质主题定制。
+一个光追级 3D 迷你黑胶唱机桌面网页：融合了开源 [`vinyl-deck`](https://github.com/madebyalexander/vinyl-deck) 的 Blender 光追序列帧与真实机械采样音效，并搭配桌面 7 寸拍立得狗狗黑胶相卡、明暗影棚主题切换与本地 MP3 自动 ID3 封面解析。
 
 ## Features
 
-- **Zero dependencies & Shadow DOM encapsulated** — drop a single ES module (`tiny-turntable.js`) into plain HTML, React, Vue, Astro, or any static site without CSS collisions.
-- **High-DPI 3D Isometric Canvas Renderer** — smooth anodized aluminum plinth, cosine-smoothed anisotropic brushed metal platter, 180g vinyl with concentric grooves & static softbox reflections, rotating album art label, and sculpted 3D tonearm hardware.
-- **3-Stage Gimballed Tonearm Physics** — cueing lever lifts the tonearm off the Y-cradle → 2nd-order spring-damper S-curve glide → hydraulic cue drop onto the groove with height-coupled cast shadow, progressive groove tracking, and subtle record micro-breathe.
-- **Morphing Now Playing Pill** — smoothly transitions from `click to play` into an expanded player bar with album art, live elapsed timer, and an accessible `<progress>` ring with an orbiting indicator dot.
-- **Built-in Web Audio Engine** — tactile needle-drop thump, needle-lift click, subtle vinyl crackle, and a warm lo-fi Rhodes chord synth fallback when no audio file is supplied.
-- **Highly Customizable** — 4 chassis finishes (`gunmetal`, `silver`, `obsidian`, `walnut`), custom vinyl colors, stylus/cartridge colors, RPM speed, and local MP3/FLAC/cover uploads.
-
-## Quick Start
-
-```html
-<script type="module" src="./tiny-turntable.js"></script>
-
-<tiny-turntable
-  title="用背脊唱情歌"
-  artist="Gareth.T"
-  cover="./assets/gareth-back.jpg"
-  src="./assets/your-track.mp3"
-  theme="gunmetal"
-  size="440px"
-  cartridge-color="#2678f5">
-</tiny-turntable>
-```
+- **Photorealistic Blender 3D Renders** — 211-frame ray-traced tonearm sprite grid (`assets/graphite/`) + real recorded CC0 mechanical lift/click SFX (`sfx/`).
+- **Authentic Turntable Behaviour** — hover to pre-swing the tonearm over the platter, click to drop the vinyl and play, click again to lift the needle in place and coast to a stop, `Esc` to return the arm.
+- **Tactile Tabletop Companion Sleeve** — archival cotton-paper Polaroid / 7-inch vinyl sleeve beside the deck with peeking circular vinyl disc and click-to-zoom preview.
+- **Customizable Controls** — switch timer digit animations (`blur` / `roll` / `drop` / `flip`), click sounds (`classic` / `tap` / `key` / `off`), `Light` / `Dark` studio themes, or drop any local MP3 (ID3v2 title/artist/cover parsed automatically).
+- **Also includes `tiny-turntable.js`** — our pure-code zero-image procedural Canvas 3D Web Component (`<tiny-turntable>`) for multi-finish (`gunmetal` / `silver` / `obsidian` / `walnut`) & colored-vinyl embedding.
 
 ## Local Preview
 
@@ -37,37 +20,8 @@ node server.mjs
 
 Then open [http://127.0.0.1:4179](http://127.0.0.1:4179) in your browser.
 
-> **Note**: You can also load any local MP3/FLAC file and custom album artwork directly using the **Load MP3** / **Cover** buttons in the bottom dock.
+## Credits & License
 
-## Attributes & JS API
-
-| Attribute | Default | Description |
-| :--- | :--- | :--- |
-| `title` | `"Headlines"` | Track title displayed in the Now Playing pill |
-| `artist` | `"Drake"` | Artist name displayed alongside elapsed time |
-| `cover` | Built-in SVG | Square album cover URL (used on both the vinyl label and pill) |
-| `src` | `""` | Optional audio URL (MP3 / FLAC / M4A / WAV); falls back to built-in synth if omitted or unavailable |
-| `theme` | `"gunmetal"` | Chassis finish: `gunmetal`, `silver`, `obsidian`, `walnut` |
-| `size` | `"360px"` | CSS width of the turntable stage |
-| `vinyl-color` | `"#0b0c10"` | Vinyl disc base color (hex/CSS color) |
-| `cartridge-color` | `"#2678f5"` | Stylus cartridge accent color |
-| `rpm` | `10.5` | Visual platter rotation speed in RPM |
-| `crackle` | `"true"` | Set `"false"` to mute background vinyl dust/crackle |
-
-### Methods & Events
-
-```js
-const player = document.querySelector('tiny-turntable');
-player.play();
-player.pause();
-player.toggle();
-player.setTrack({ title: 'Track', artist: 'Artist', cover: './cover.jpg', src: './song.mp3' });
-
-player.addEventListener('turntable-play', () => {});
-player.addEventListener('turntable-pause', () => {});
-player.addEventListener('turntable-ended', () => {});
-```
-
-## License
-
-MIT
+- Project code & tabletop layout: MIT
+- `vinyl-deck.js` & `assets/graphite/`: [madebyalexander/vinyl-deck](https://github.com/madebyalexander/vinyl-deck) (MIT)
+- `sfx/`: CC0 (see `sfx/LICENSE.txt`)
